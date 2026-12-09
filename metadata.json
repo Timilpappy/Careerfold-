@@ -1,0 +1,6 @@
+{
+  "name": "Careerfold",
+  "description": "Find Your People. Join Your Circle. Grow Together. A community-centered social and professional networking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
